@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ritesh Jethmalani</title>
-<meta name="description" content="Ritesh Jethmalani: Senior Software Engineer, 15+ years building secure, large-scale cloud and data systems at Microsoft, Amazon and GE.">
+<meta name="description" content="Ritesh Jethmalani: Senior Software Engineer and technical lead, 15 years building secure, large-scale distributed systems and data platforms at Microsoft, Amazon and GE.">
 <meta name="theme-color" content="#0a0d0c">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230a0d0c'/><text x='12' y='44' font-family='monospace' font-size='30' font-weight='700' fill='%235eead4'>&gt;_</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -94,7 +94,7 @@ footer{color:var(--dim);font-size:12px;margin-top:12px;text-align:center}
   <div id="screen" role="log" aria-live="polite">
     <noscript>
       <h1>Ritesh Jethmalani</h1>
-      <p>Senior Software Engineer, 15+ years building secure, large-scale cloud, data and distributed systems at Microsoft, Amazon and GE.</p>
+      <p>Senior Software Engineer and technical lead, 15 years building secure, large-scale distributed systems and data platforms at Microsoft, Amazon and GE.</p>
       <p><a href="https://www.linkedin.com/in/ritesh-jethmalani/">LinkedIn</a> · <a href="https://github.com/claudetourist">GitHub</a> · <a href="https://www.instagram.com/myth.learn/">Instagram</a></p>
     </noscript>
     <div id="log"></div>
@@ -127,12 +127,17 @@ const LINKS = {
 };
 
 const JOBS = [
-  {when:'2022 — now', co:'Microsoft Purview', role:'Senior Software Engineer · eDiscovery, Insider Risk Management',
-   pts:['Pipelines processing billions of events a day to surface insider-risk insights',
-        'Led the migration of a core data store to Kusto across public and sovereign clouds, with no customer-visible incidents',
-        'Long-time security owner for the product org under Microsoft’s Secure Future Initiative',
-        'Tech lead on detection features; overhauled alerting for lower latency and higher throughput',
-        'Builds AI-assisted engineering tools: an LLM incident-triage copilot, MCP servers, AI code review']},
+  {when:'2026 — now', co:'Microsoft Purview · eDiscovery', role:'Senior Software Engineer · Technical Lead',
+   pts:['Fixed 25+ security issues in under six months: service-to-service access, storage, secret handling',
+        'Own the production export pipeline (hundreds of GB per export): reliability, throughput, on-call',
+        'Main AI champion for an org of 200+ engineers; one of ~10 security champions across 40 teams']},
+  {when:'2022 — 2026', co:'Microsoft Purview · Insider Risk Management', role:'Senior Software Engineer · Technical Lead',
+   pts:['Led a 4-engineer team moving 200 TB from Elasticsearch to Azure Data Explorer in 4 months across 45+ regions: est. $3M a year saved, P90 latency halved',
+        'Re-architected a customer-critical alert pipeline (hundreds of millions of events a day) from streaming to hourly Spark batch: throttling warnings down 75%',
+        'Cut high-severity incidents from 50+ a week to under 5, leading a cross-team group without formal authority',
+        'Security lead for 2 years (Secure Future Initiative): 50+ items closed across 4 teams, threat models, a zero-incident Managed Identity move',
+        'Built an LLM incident-triage agent used by ~50 engineers (Azure OpenAI, RAG) and an MCP server for monitoring data',
+        'Mentored 7+ engineers, 5+ since promoted to Senior or above']},
   {when:'2020 — 2022', co:'Microsoft Intune', role:'Software Engineer',
    pts:['Owned core reporting infrastructure across 50+ microservices',
         'Redesigned event processing for horizontal scale and scenario isolation']},
@@ -147,16 +152,19 @@ const JOBS = [
 ];
 
 const SKILLS = [
-  ['security', 'Managed Identity, secrets & key mgmt, app-level encryption, threat modeling, prod hardening'],
-  ['data', 'Apache Spark, Kusto/KQL, Azure Data Factory, Event Hubs, Cosmos DB, SQL, Postgres, streaming'],
-  ['cloud', 'Azure, Service Fabric, Durable Functions, microservices, REST APIs, large migrations, on-call'],
-  ['ai-eng', 'Azure OpenAI, MCP servers, LLM triage tools, agent-ready repos, AI code review'],
-  ['langs', 'C#/.NET, Scala, Java, C++, Python, JavaScript/TypeScript'],
+  ['systems', 'System design, multi-tenant SaaS, multi-region, high availability, partitioning, throttling, idempotency, caching'],
+  ['data', 'Apache Spark, Azure Data Explorer (Kusto/KQL), Elasticsearch, Event Hubs, Data Factory, Cosmos DB, Redis, SQL'],
+  ['security', 'OAuth 2.0/OIDC (Entra ID, MSAL), Managed Identity, keyless auth, RBAC, threat modeling, Key Vault, encryption'],
+  ['cloud', 'Azure, Service Fabric, Azure Functions, CI/CD, observability, on-call, incident management, postmortems'],
+  ['ai-eng', 'LLM agents, agentic workflows, RAG, embeddings, Azure OpenAI, MCP servers, AI code review'],
+  ['langs', 'C#/.NET, Scala, Java, SQL, KQL, TypeScript, PowerShell, C++, Python'],
 ];
 
 const PROJECTS = [
   {name:'backup-hub', desc:'Windows desktop app with two jobs: reliable backups across external drives, and an index of every file so anything can be found again. Drives are recognised by name, not letter.', tags:['windows','desktop','sqlite']},
   {name:'vault', desc:'Private, local-first app for money and life admin: accounts, home, reminders, an emergency kit and full search, with encrypted backups.', tags:['local-first','encryption']},
+  {name:'blast-radius', desc:'A system-design learning app (installable web app): 1,500+ quiz questions across 129 topics, from caching and queues to consensus, plus hands-on design exercises.', tags:['pwa','javascript','cloudflare']},
+  {name:'tray-tools', desc:'Two zero-install Windows tray apps in pure PowerShell/WPF: a see-through Pomodoro timer, and Reminders that still shows anything that came due while the PC was off. Open source soon.', tags:['windows','powershell','wpf']},
   {name:'pm25-mumbai', desc:'Zindi “Google Mumbai Data Challenge” entry: hourly PM2.5 air-quality forecasts for four city stations from weather and pollution data, scored by RMSE.', tags:['python','ml','time-series']},
   {name:'vastu-scanner', desc:'A phone app for quick Vastu checks of a home. Open source.', tags:['mobile','oss'], href:'https://github.com/claudetourist/vastuscanner'},
 ];
@@ -177,8 +185,8 @@ const C = {
  ╚═╝  ╚═╝ ╚════╝</pre><div>
 <div><span class="g">ritesh</span>@<span class="g">jethmalani</span></div><div class="m">──────────────────────</div>
 <div class="kv"><span class="k">Name</span><span>Ritesh Jethmalani</span>
-<span class="k">Role</span><span>Senior Software Engineer</span>
-<span class="k">Uptime</span><span>15+ years in industry</span>
+<span class="k">Role</span><span>Senior Software Engineer · Tech Lead</span>
+<span class="k">Uptime</span><span>15 years in industry, 12 at Microsoft</span>
 <span class="k">Hosts</span><span>Microsoft · Amazon · GE</span>
 <span class="k">Focus</span><span>Security, data, distributed systems</span>
 <span class="k">Shell</span><span>AI-assisted engineering</span>
@@ -193,7 +201,7 @@ shipped designs, keeping calm on live-site incidents, and helping engineers grow
 independent owners.
 
 Off the clock I build <span class="p">small, dependable tools</span> for my own setup (backups,
-file indexing, personal finance) and enter data competitions to practise forecasting.
+file indexing, reminders) and learning apps, and enter data competitions to practise forecasting.
 
 <span class="m">Past Facebook Hacker Cup semi-finalist · Google Code Jam round 2.</span>
 <span class="m">Next:</span> ${run('experience')} <span class="m">or</span> ${run('projects')}`},
